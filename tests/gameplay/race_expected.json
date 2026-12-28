@@ -1,0 +1,230 @@
+{
+ "0": {
+  "character": 5,
+  "position": [
+   -655360,
+   17039360,
+   52428800
+  ],
+  "speed": [
+   0,
+   196608,
+   360448
+  ],
+  "edge": 0,
+  "flags": 4,
+  "stun": 0,
+  "direction": -16384,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "1": {
+  "character": 5,
+  "position": [
+   -653716,
+   17236571,
+   52791778
+  ],
+  "speed": [
+   1644,
+   197211,
+   362978
+  ],
+  "edge": -38,
+  "flags": 5,
+  "stun": 0,
+  "direction": -15350,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "10": {
+  "character": 5,
+  "position": [
+   -639394,
+   19821885,
+   55959033
+  ],
+  "speed": [
+   1548,
+   357573,
+   342813
+  ],
+  "edge": 0,
+  "flags": 5,
+  "stun": 0,
+  "direction": -16385,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "30": {
+  "character": 5,
+  "position": [
+   52121,
+   25561346,
+   63400667
+  ],
+  "speed": [
+   21257,
+   235116,
+   407435
+  ],
+  "edge": -299,
+  "flags": 0,
+  "stun": 0,
+  "direction": -14235,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "50": {
+  "character": 5,
+  "position": [
+   -1404079,
+   30316363,
+   72257369
+  ],
+  "speed": [
+   -171028,
+   238957,
+   450873
+  ],
+  "edge": -433,
+  "flags": 0,
+  "stun": 0,
+  "direction": -13496,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "70": {
+  "character": 5,
+  "position": [
+   -7149338,
+   36371242,
+   79823625
+  ],
+  "speed": [
+   -382005,
+   300807,
+   335337
+  ],
+  "edge": -456,
+  "flags": 0,
+  "stun": 0,
+  "direction": -11611,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "90": {
+  "character": 5,
+  "position": [
+   -15958776,
+   41654041,
+   85426595
+  ],
+  "speed": [
+   -469386,
+   249402,
+   220829
+  ],
+  "edge": -456,
+  "flags": 0,
+  "stun": 0,
+  "direction": -8961,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "110": {
+  "character": 5,
+  "position": [
+   -25097498,
+   45479751,
+   89887218
+  ],
+  "speed": [
+   -420343,
+   158155,
+   237009
+  ],
+  "edge": -456,
+  "flags": 0,
+  "stun": 0,
+  "direction": -5289,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "120": {
+  "character": 5,
+  "position": [
+   -28170010,
+   46516475,
+   92347244
+  ],
+  "speed": [
+   251037,
+   64518,
+   -69178
+  ],
+  "edge": -458,
+  "flags": 0,
+  "stun": 33,
+  "direction": -2747,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "125": {
+  "character": 5,
+  "position": [
+   -27066819,
+   46951558,
+   92276884
+  ],
+  "speed": [
+   216316,
+   101047,
+   14634
+  ],
+  "edge": -458,
+  "flags": 0,
+  "stun": 28,
+  "direction": 20075,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "130": {
+  "character": 5,
+  "position": [
+   -26021925,
+   47570532,
+   92550179
+  ],
+  "speed": [
+   203533,
+   140677,
+   79940
+  ],
+  "edge": -458,
+  "flags": 0,
+  "stun": 23,
+  "direction": 16924,
+  "points": 0,
+  "pad": "bfff"
+ },
+ "150": {
+  "character": 5,
+  "position": [
+   -22332146,
+   51440464,
+   95525523
+  ],
+  "speed": [
+   150314,
+   250617,
+   171064
+  ],
+  "edge": -458,
+  "flags": 0,
+  "stun": 3,
+  "direction": 11753,
+  "points": 0,
+  "pad": "bfff"
+ }
+}

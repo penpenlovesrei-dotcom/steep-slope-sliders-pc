@@ -1,0 +1,14 @@
+# The repository holds the port's own code, tools and tests only: never the game's discs, its program, the C++ made from
+# it, a decompilation, a disassembly or a picture of the game. Everything is left out but what is listed below.
+/*
+!/.gitignore
+!/README.md
+!/game.toml
+!/source/
+!/tools/
+!/tests/
+/tools/upstream/
+/tests/renderer/prototypes/
+/tests/reference/
+__pycache__/
+*.pyc

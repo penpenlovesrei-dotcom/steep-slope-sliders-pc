@@ -1,0 +1,79 @@
+# What the recompiler needs to know about the game (format: source/recomp/saturnrecomp/config.py).
+[game]
+name = "Steep Slope Sliders (USA)"
+build = "build"
+
+[[module]]
+name = "SSS"
+file = "input/work/files/0.BIN"
+base = 0x06004000
+# Hand-written library code (0x0604D77C and some 37 others) drops its return address to go back two calls.
+unwind_returns = true
+# Entries saturn-recomp's discovery misses: found by saturnkit or tools/analysis/discover.py, or by a run that stopped.
+# Of the 28: 0604B018 and 0604B294 are called in our runs. 0600B438, 0600DF6C, 0602464C, 06024B84, 060252FC, 0604748C,
+# 06047494 and 0604C6E8 have their address in a pointer. Those that start with 2FE6 or 2F86 after data are whole functions
+# nothing refers to. Taken out: 06011218, 060192B0, 0601E350, 06020202, 06020604, 06026112, 060292A2 and 0604D73A, each in the
+# middle of another function: no branch from outside it and no pointer leads there, and no run called them.
+# 0601D828 to 0601D838 were taken out: they are the ranking's words "5TH" to "1ST", which 06067640 points to.
+seeds = [
+    0x06004B90, 0x06004BA0, 0x06004BB8, 0x06004BC8, 0x0600B438, 0x0600DF6C, 0x06012E02, 0x0602464C,
+    0x06024B84, 0x060252FC, 0x060270FC, 0x0602725C, 0x0602726C, 0x06032510, 0x060326F4, 0x06032A54,
+    0x06032BD0, 0x06035420, 0x0603543C, 0x06035464, 0x06035480, 0x0604748C, 0x06047494, 0x0604B018,
+    0x0604B294, 0x0604B7C0, 0x0604C6E8, 0x0604F21C,
+]
+
+# The game's cooperative tasks switch stacks: source/game/sss_kernel.cpp
+[[replace]]
+module = "SSS"
+at = 0x06004194
+symbol = "sss_task_yield"
+
+[[replace]]
+module = "SSS"
+at = 0x060042A4
+symbol = "sss_task_exit"
+
+# What the native 3D renderer reads before projection: source/renderer/scene_capture.cpp
+[[hook]]
+module = "SSS"
+at = 0x0604AB24
+
+[[hook]]
+module = "SSS"
+at = 0x060494C0
+
+[[hook]]
+module = "SSS"
+at = 0x0604ABD6
+
+[[hook]]
+module = "SSS"
+at = 0x0603EDAA
+
+[[hook]]
+module = "SSS"
+at = 0x0604A724
+
+[[hook]]
+module = "SSS"
+at = 0x0604A744
+
+[[hook]]
+module = "SSS"
+at = 0x06012658
+
+[[hook]]
+module = "SSS"
+at = 0x0603EDEA
+
+[[hook]]
+module = "SSS"
+at = 0x06010AE0
+
+[[hook]]
+module = "SSS"
+at = 0x060143CC
+
+[[hook]]
+module = "SSS"
+at = 0x0604A77C
