@@ -23,3 +23,9 @@ py -3 tools/disc/prepare.py <your disc image> --out input/work      # input/euro
 py -3 tools/build/build.py --config Release --target saturn         # --version eu or jp for the other releases
 build/Release/saturn.exe --cue input/work/disc.cue
 ```
+
+## Licence
+MIT (`LICENSE`), for the port's own code. `source/recomp` and `source/runtime` keep their own MIT licence (saturn-recomp),
+and the libraries in `source/runtime/third_party` theirs (`source/runtime/THIRD_PARTY.md`). *Steep Slope Sliders* itself
+belongs to its owners and is not covered: bring your own disc.
+
