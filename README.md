@@ -7,6 +7,11 @@ This repository holds the port's own code, tools and tests only. It contains no 
 no C++ translated from it, no decompilation and no picture. You need your own disc (American, European or Japanese release);
 the game is translated and compiled on your PC from it.
 
+## Download
+The installer is in the [releases](https://github.com/penpenlovesrei-dotcom/steep-slope-sliders-pc/releases/latest)
+([1.0.0](https://github.com/penpenlovesrei-dotcom/steep-slope-sliders-pc/releases/tag/v1.0.0)): extract
+`SteepSlopeSliders-Installer.zip`, run `Installer.exe` and give it your disc's image. It holds nothing of the game.
+
 ## Layout
 - `source/recomp`: the SH-2 to C++ recompiler (from saturn-recomp, MIT licence, `source/recomp/LICENSE`).
 - `source/runtime`: the Saturn's hardware around the translated program (from saturn-recomp, MIT; third parties in `source/runtime/THIRD_PARTY.md`).
